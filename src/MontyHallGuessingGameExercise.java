@@ -69,7 +69,7 @@ public class MontyHallGuessingGameExercise {
             System.out.println("You won!");
         }
         else {
-            System.out.println("You got the goat! :(");
+            System.out.println("You got the goat!!! :(");
         }
     }
 
